@@ -1,0 +1,159 @@
+# =============================================================================
+# WigglyWoosh Ecosystem — Root .gitignore
+# Applies globally to all sub-projects in this monorepo workspace.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Node.js / NPM (wigglywoosh-backend, wigglywoosh-app)
+# -----------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+.npm/
+.yarn/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# -----------------------------------------------------------------------------
+# Python (zooglossia-engine)
+# -----------------------------------------------------------------------------
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Bytecode cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+site-packages/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+.pytest_cache/
+.hypothesis/
+
+# Jupyter Notebooks (checkpoints)
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# MyPy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# ML model artifacts (large binaries — manage via DVC or artifact store)
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.bin
+*.pkl
+*.h5
+zooglossia-engine/models/*.pt
+zooglossia-engine/models/*.onnx
+
+# -----------------------------------------------------------------------------
+# Environment Variables & Secrets (ALL sub-projects)
+# -----------------------------------------------------------------------------
+.env
+.env.*
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.staging
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# -----------------------------------------------------------------------------
+# Operating System artifacts
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------------------------------------
+# IDE & Editor artifacts
+# -----------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# -----------------------------------------------------------------------------
+# Logs & Runtime artifacts
+# -----------------------------------------------------------------------------
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# -----------------------------------------------------------------------------
+# Docker
+# -----------------------------------------------------------------------------
+.dockerignore
+docker-compose.override.yml
+
+# -----------------------------------------------------------------------------
+# Terraform / Infrastructure (future)
+# -----------------------------------------------------------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
