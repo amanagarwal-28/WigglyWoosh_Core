@@ -12,6 +12,7 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 package-lock.json
+!wigglywoosh-app/package-lock.json
 yarn.lock
 .npm/
 .yarn/
@@ -92,6 +93,7 @@ zooglossia-engine/models/*.onnx
 # -----------------------------------------------------------------------------
 .env
 .env.*
+!.env.example
 .env.local
 .env.development
 .env.development.local

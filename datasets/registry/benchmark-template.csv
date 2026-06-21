@@ -1,0 +1,7 @@
+modality,dataset,model,task,german_shepherd_subset,metric,value,notes
+audio,DogSpeak_Dataset,zooglossia-sim-audio,bark_breed_classification,true,accuracy,,German Shepherd subset benchmark target
+audio,DogSpeak_Dataset,wav2vec2-transfer,bark_context_proxy,true,f1_macro,,Compare against AVES/AVEX embeddings
+audio,AudioSet Dog,YAMNet,bark_no_bark,false,precision_recall,,Use as pre-filter only
+vision,Dog-Pose,YOLO-pose,dog_keypoints,false,map50_95,,POC pose quality
+imu,Mendeley movement sensor,random_forest,activity_classification,false,f1_macro,,Rest/walk/run/shake mapping
+vitals,Resting HR/RR in Dogs,reference_table,baseline_guardrails,false,coverage,,Reference only; not direct training

@@ -1,0 +1,18 @@
+from app.models.entities import (  # noqa: F401
+    ActivityClass,
+    Alert,
+    AlertSeverity,
+    CommandStatus,
+    Device,
+    DeviceStatus,
+    DeviceType,
+    DispenseCommand,
+    FeedEvent,
+    FeedEventType,
+    FusionEvent,
+    HubIntentEvent,
+    IntentClass,
+    Pet,
+    PetBaseline,
+    TagTelemetry,
+)

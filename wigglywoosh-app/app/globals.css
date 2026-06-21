@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f8f5ee;
+}
+
+body {
+  margin: 0;
+  background: #f8f5ee;
+  color: #18231f;
+}
+
+button,
+input {
+  font: inherit;
+}
